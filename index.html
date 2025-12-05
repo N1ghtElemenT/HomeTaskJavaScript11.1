@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Canvas</title>
+  <link rel="stylesheet" href="./styles/reset.css" />
+</head>
+<body>
+
+  <div style="padding: 10px; display: flex; gap: 20px;">
+    <label>
+      Колір лінії:
+      <input type="color" id="colorPicker" value="#000000">
+    </label>
+
+    <label>
+      Товщина лінії:
+      <input type="range" id="widthPicker" min="1" max="30" value="3">
+    </label>
+  </div>
+
+  <canvas id="canvas"></canvas>
+
+  <script src="./paint.js"></script>
+</body>
+</html>
